@@ -396,6 +396,7 @@ import { FiArrowRight } from "react-icons/fi";
 
 import flutterwaveLogo from "../assets/flutterwave.png";
 import korapayLogo from "../assets/korapay.png";
+import USDTLogo from "../assets/usdt-logo.png";
 
 import "../styles/fundwallet.css";
 
@@ -649,9 +650,11 @@ const FundWallet = () => {
                         >
                             <div className="payment-left">
 
-                                <div className="nowpayments-logo">
-                                    ₮
-                                </div>
+                               <img
+                                    src={USDTLogo}
+                                    alt="USDT"
+                                    className="payment-logo"
+                                />
 
                                 <div>
                                     <h4>NOWPayments</h4>
