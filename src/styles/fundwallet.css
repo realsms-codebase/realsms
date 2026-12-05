@@ -171,6 +171,14 @@
   color:var(--secondary-text);
 }
 
+.payment-note {
+    display: block;
+    margin-top: 4px;
+    font-size: 11px;
+    color: var(--secondary-text);
+    font-weight: 500;
+}
+
 /* radio alignment */
 .payment-item input[type="radio"]{
   width:18px;
