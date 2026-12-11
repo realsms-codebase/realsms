@@ -26,7 +26,7 @@ const FundWallet = () => {
 
     const disabledGateways = {
         flutterwave: false,
-        korapay: true,
+        korapay: false,
         nowpayments: false,
     };
 
@@ -432,43 +432,43 @@ const FundWallet = () => {
 
                         </div>
 
-                        {/* KORAPAY */}
+                      {/* KORAPAY */}
 
-                        <div
-                            className="payment-item disabled"
-                        >
-                            <div className="payment-left">
+<div
+    className={`payment-item ${
+        payment === "korapay" ? "selected" : ""
+    }`}
+    onClick={() => {
+        if (!disabledGateways.korapay) {
+            setPayment("korapay");
+        }
+    }}
+>
+    <div className="payment-left">
 
-                                <img
-                                    src={korapayLogo}
-                                    alt="Korapay"
-                                    className="payment-logo"
-                                />
+        <img
+            src={korapayLogo}
+            alt="Korapay"
+            className="payment-logo"
+        />
 
-                                <div>
-                                    <h4>
-                                        Korapay
+        <div>
+            <h4>Korapay</h4>
 
-                                        <span className="gateway-status">
-                                            Temporarily unavailable
-                                        </span>
-                                    </h4>
+            <small>
+                Cards • Bank Transfer
+            </small>
+        </div>
 
-                                    <small>
-                                        Cards • Bank Transfer
-                                    </small>
-                                </div>
+    </div>
 
-                            </div>
+    <input
+        type="radio"
+        checked={payment === "korapay"}
+        readOnly
+    />
 
-                            <input
-                                type="radio"
-                                checked={false}
-                                readOnly
-                                disabled
-                            />
-
-                        </div>
+</div>
 
                         {/* NOWPAYMENTS */}
 
