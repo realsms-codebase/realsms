@@ -10,7 +10,7 @@ import {
   FiPlusCircle,
   FiHeadphones,
   FiFileText,
-  FiPlayCircle,
+  FiTool,
   FiChevronDown,
   FiSettings,
 } from "react-icons/fi";
@@ -173,6 +173,13 @@ const UserSidebar = ({ isOpen, toggleSidebar }) => {
             <span>Purchase Logs</span>
           </NavLink>
 
+           <NavLink to="/video-tutorials" className={({ isActive }) =>
+            isActive ? "sidebar__link active" : "sidebar__link"
+          } onClick={handleNavClick}>
+            <FiTool  />
+            <span>Tools</span>
+          </NavLink>
+
           <NavLink to="/order-history" className={({ isActive }) =>
             isActive ? "sidebar__link active" : "sidebar__link"
           } onClick={handleNavClick}>
@@ -199,13 +206,6 @@ const UserSidebar = ({ isOpen, toggleSidebar }) => {
           } onClick={handleNavClick}>
             <FiPlusCircle />
             <span>Fund Wallet</span>
-          </NavLink>
-
-          <NavLink to="/video-tutorials" className={({ isActive }) =>
-            isActive ? "sidebar__link active" : "sidebar__link"
-          } onClick={handleNavClick}>
-            <FiPlayCircle />
-            <span>Video Tutorials</span>
           </NavLink>
 
           <NavLink to="/support" className={({ isActive }) =>
