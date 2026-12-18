@@ -82,8 +82,8 @@ export default function Settings() {
     {
       icon: <FiPlayCircle />,
       title: "Video Tutorials",
-      desc: "Customize theme and colors",
-      path: "/settings/appearance",
+      desc: "Watch step-by-step guides and learn how to use the platform.",
+      path: "/settings/video-tutorials",
     },
    {
      icon: <FiGlobe  />,
