@@ -4,6 +4,7 @@ import {
   FiMoon,
   FiChevronRight,
   FiGlobe,
+  FiPlayCircle,
   FiLogOut,
 } from "react-icons/fi";
 
@@ -75,6 +76,12 @@ export default function Settings() {
     {
       icon: <FiMoon />,
       title: "Appearance",
+      desc: "Customize theme and colors",
+      path: "/settings/appearance",
+    },
+    {
+      icon: <FiPlayCircle />,
+      title: "Video Tutorials",
       desc: "Customize theme and colors",
       path: "/settings/appearance",
     },
