@@ -173,7 +173,7 @@ const UserSidebar = ({ isOpen, toggleSidebar }) => {
             <span>Purchase Logs</span>
           </NavLink>
 
-           <NavLink to="/video-tutorials" className={({ isActive }) =>
+           <NavLink to="/tools" className={({ isActive }) =>
             isActive ? "sidebar__link active" : "sidebar__link"
           } onClick={handleNavClick}>
             <FiTool  />
