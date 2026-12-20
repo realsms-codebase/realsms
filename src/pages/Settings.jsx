@@ -6,6 +6,7 @@ import {
   FiGlobe,
   FiPlayCircle,
   FiLogOut,
+  FiHeadphones,
 } from "react-icons/fi";
 
 import { useNavigate } from "react-router-dom";
@@ -90,6 +91,12 @@ export default function Settings() {
      title: "Language",
      desc: "Choose your preferred language and personalize your experience",
      path: "/settings/language",
+    },
+    {
+     icon: <FiHeadphones />,
+     title: "Support",
+     desc: "Get help, contact our support team, and resolve any issues you encounter.",
+     path: "/settings/support",
     },
   ];
 
