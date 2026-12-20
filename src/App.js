@@ -167,7 +167,7 @@ function App() {
                                         />
 
                                         <Route
-                                            path="/video-tutorials"
+                                            path="/settings/video-tutorials"
                                             element={<VideoTutorials />}
                                         />
 
