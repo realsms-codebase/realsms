@@ -147,11 +147,6 @@ function App() {
                                         />
 
                                         <Route
-                                            path="/support"
-                                            element={<Support />}
-                                        />
-
-                                        <Route
                                             path="/settings"
                                             element={<Settings />}
                                         />
@@ -170,6 +165,11 @@ function App() {
                                             path="/settings/video-tutorials"
                                             element={<VideoTutorials />}
                                         />
+
+                                         <Route
+                                            path="/settings/support"
+                                            element={<Support />}
+                                        />       
 
                                         {/* 404 inside Layout */}
                                         <Route
