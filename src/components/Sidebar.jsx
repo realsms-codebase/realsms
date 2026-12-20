@@ -26,7 +26,6 @@ const UserSidebar = ({ isOpen, toggleSidebar }) => {
   const [displayName, setDisplayName] = useState("User");
   const [email, setEmail] = useState("");
 
-  const { unreadMessages, setUnreadMessages } = useUnread();
   const navigate = useNavigate();
 
   const getToken = () => localStorage.getItem("token");
