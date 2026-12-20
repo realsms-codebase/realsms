@@ -74,37 +74,6 @@ const UserSidebar = ({ isOpen, toggleSidebar }) => {
     fetchUser();
   }, []);
 
-  // UNREAD MESSAGES
-  useEffect(() => {
-    const fetchUnreadMessages = async () => {
-      try {
-        const token = getToken();
-        if (!token) return;
-
-        const res = await fetch(
-          `${process.env.REACT_APP_API_URL}/api/support/user/unread`,
-          {
-            headers: {
-              Authorization: `Bearer ${token}`,
-            },
-          }
-        );
-
-        if (res.ok) {
-          const data = await res.json();
-          setUnreadMessages(data.count || 0);
-        }
-      } catch (err) {
-        console.error(err);
-      }
-    };
-
-    fetchUnreadMessages();
-
-    const interval = setInterval(fetchUnreadMessages, 30000);
-    return () => clearInterval(interval);
-  }, [setUnreadMessages]);
-
   // LOGOUT
   // const handleLogout = () => {
   //   localStorage.removeItem("token");
