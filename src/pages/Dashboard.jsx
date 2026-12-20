@@ -18,6 +18,8 @@ import { useBalance } from "../context/BalanceContext";
 import banner1 from "../assets/support-banner.png";
 import banner2 from "../assets/number-banner.png";
 import banner3 from "../assets/vpn-banner.png";
+import banner4 from "../assets/gifts-banner.png";
+import banner5 from "../assets/tools-banner.png";
 import "../styles/dashboard.css";
 
 const API_URL =
@@ -42,6 +44,8 @@ const slides = [
     { image: banner1 },
     { image: banner2 },
     { image: banner3 },
+    { image: banner4 },
+    { image: banner5 },
 ];
 
 const Dashboard = ({ darkMode }) => {
