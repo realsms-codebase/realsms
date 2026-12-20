@@ -17,7 +17,6 @@ import {
 
 import "../styles/sidebar.css";
 import logo from "../assets/logo.png";
-import { useUnread } from "../context/UnreadContext";
 
 const UserSidebar = ({ isOpen, toggleSidebar }) => {
   const [isMobile, setIsMobile] = useState(false);
