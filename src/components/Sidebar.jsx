@@ -8,11 +8,11 @@ import {
   FiClock,
   FiCreditCard,
   FiPlusCircle,
-  FiHeadphones,
   FiFileText,
   FiTool,
   FiChevronDown,
   FiSettings,
+  FiGift,
 } from "react-icons/fi";
 
 import "../styles/sidebar.css";
@@ -180,6 +180,13 @@ const UserSidebar = ({ isOpen, toggleSidebar }) => {
             <span>Tools</span>
           </NavLink>
 
+           <NavLink to="/gifts" className={({ isActive }) =>
+            isActive ? "sidebar__link active" : "sidebar__link"
+          } onClick={handleNavClick}>
+            <FiGift />
+            <span>Gifts</span>
+          </NavLink>
+
           <NavLink to="/order-history" className={({ isActive }) =>
             isActive ? "sidebar__link active" : "sidebar__link"
           } onClick={handleNavClick}>
@@ -206,21 +213,6 @@ const UserSidebar = ({ isOpen, toggleSidebar }) => {
           } onClick={handleNavClick}>
             <FiPlusCircle />
             <span>Fund Wallet</span>
-          </NavLink>
-
-          <NavLink to="/support" className={({ isActive }) =>
-            isActive
-              ? "sidebar__link active sidebar__link--badge"
-              : "sidebar__link sidebar__link--badge"
-          } onClick={handleNavClick}>
-            <FiHeadphones />
-            <span>Support</span>
-
-            {unreadMessages > 0 && (
-              <span className="sidebar__badge">
-                {unreadMessages}
-              </span>
-            )}
           </NavLink>
         </nav>
 
