@@ -337,6 +337,129 @@
   background: white;
 }
 
+
+/* =========================
+   QUICK LINKS
+========================= */
+
+.quick-links {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 14px;
+    margin-bottom: 24px;
+}
+
+.quick-link {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 0;
+    padding: 14px;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    color: var(--text-color);
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.quick-link:hover {
+    border-color: var(--primary);
+    transform: translateY(-2px);
+}
+
+.quick-link-icon {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-size: 17px;
+}
+
+.quick-link span {
+    flex: 1;
+    min-width: 0;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.quick-link > svg {
+    font-size: 15px;
+    color: var(--secondary-text);
+    flex-shrink: 0;
+}
+
+/* Icon Colors */
+.quick-link-icon.purple {
+    background: #ede9fe;
+    color: #7c3aed;
+}
+
+.quick-link-icon.blue {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.quick-link-icon.orange {
+    background: #fff7ed;
+    color: #ea580c;
+}
+
+.quick-link-icon.pink {
+    background: #fce7f3;
+    color: #db2777;
+}
+
+.quick-link-icon.green {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+/* Tablet */
+@media (max-width: 1100px) {
+    .quick-links {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .quick-links {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        margin-bottom: 18px;
+    }
+
+    .quick-link {
+        padding: 12px 10px;
+        gap: 9px;
+        border-radius: 10px;
+    }
+
+    .quick-link-icon {
+        width: 34px;
+        height: 34px;
+        min-width: 34px;
+        border-radius: 8px;
+        font-size: 15px;
+    }
+
+    .quick-link span {
+        font-size: 11px;
+    }
+
+    .quick-link > svg {
+        font-size: 13px;
+    }
+}
+
+
 /* Stats */
 .stats-grid {
   display: grid;
