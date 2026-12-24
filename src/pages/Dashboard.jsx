@@ -428,14 +428,15 @@ const Dashboard = ({ darkMode }) => {
                 </div>
             </div>
 
-            {/* Quick Links */}
+           
+{/* Quick Links */}
 <div className="quick-links">
     <a href="/buy-numbers" className="quick-link">
         <div className="quick-link-icon purple">
             <FiShoppingCart />
         </div>
         <span>Buy Numbers</span>
-        <FiChevronRight className="quick-link-arrow" />
+        <FiChevronRight />
     </a>
 
     <a href="/purchase-logs" className="quick-link">
@@ -443,7 +444,7 @@ const Dashboard = ({ darkMode }) => {
             <FiFileText />
         </div>
         <span>Purchase Logs</span>
-        <FiChevronRight className="quick-link-arrow" />
+        <FiChevronRight />
     </a>
 
     <a href="/tools" className="quick-link">
@@ -451,7 +452,7 @@ const Dashboard = ({ darkMode }) => {
             <FiTool />
         </div>
         <span>Tools</span>
-        <FiChevronRight className="quick-link-arrow" />
+        <FiChevronRight />
     </a>
 
     <a href="/gifts" className="quick-link">
@@ -459,26 +460,17 @@ const Dashboard = ({ darkMode }) => {
             <FiGift />
         </div>
         <span>Gifts</span>
-        <FiChevronRight className="quick-link-arrow" />
+        <FiChevronRight />
     </a>
 
     <a href="/esim" className="quick-link">
-    <div className="quick-link-icon green">
-        <FiSmartphone />
-    </div>
-    <span>eSIM</span>
-    <FiChevronRight className="quick-link-arrow" />
-</a>
-
-    <a href="/api-docs" className="quick-link">
-        <div className="quick-link-icon violet">
-            <FiBookOpen />
+        <div className="quick-link-icon green">
+            <FiSmartphone />
         </div>
-        <span>API Documentation</span>
-        <FiChevronRight className="quick-link-arrow" />
+        <span>eSIM</span>
+        <FiChevronRight />
     </a>
 </div>
-
             {/* Stats */}
             <div className="stats-grid">
                 <div className="stat-card">
