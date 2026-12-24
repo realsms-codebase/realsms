@@ -11,6 +11,11 @@ import {
     FiShield,
     FiTrendingUp,
     FiZap,
+    FiShoppingCart,
+    FiTool,
+    FiGift,
+    FiCode,
+    FiBookOpen,
 } from "react-icons/fi";
 import { FaWallet } from "react-icons/fa";
 import { FaTelegramPlane, FaWhatsapp } from "react-icons/fa";
@@ -423,6 +428,57 @@ const Dashboard = ({ darkMode }) => {
                     ))}
                 </div>
             </div>
+
+            {/* Quick Links */}
+<div className="quick-links">
+    <a href="/buy-numbers" className="quick-link">
+        <div className="quick-link-icon purple">
+            <FiShoppingCart />
+        </div>
+        <span>Buy Numbers</span>
+        <FiChevronRight className="quick-link-arrow" />
+    </a>
+
+    <a href="/purchase-logs" className="quick-link">
+        <div className="quick-link-icon blue">
+            <FiFileText />
+        </div>
+        <span>Purchase Logs</span>
+        <FiChevronRight className="quick-link-arrow" />
+    </a>
+
+    <a href="/tools" className="quick-link">
+        <div className="quick-link-icon orange">
+            <FiTool />
+        </div>
+        <span>Tools</span>
+        <FiChevronRight className="quick-link-arrow" />
+    </a>
+
+    <a href="/gifts" className="quick-link">
+        <div className="quick-link-icon pink">
+            <FiGift />
+        </div>
+        <span>Gifts</span>
+        <FiChevronRight className="quick-link-arrow" />
+    </a>
+
+    <a href="/esim" className="quick-link">
+    <div className="quick-link-icon green">
+        <FiSmartphone />
+    </div>
+    <span>eSIM</span>
+    <FiChevronRight className="quick-link-arrow" />
+</a>
+
+    <a href="/api-docs" className="quick-link">
+        <div className="quick-link-icon violet">
+            <FiBookOpen />
+        </div>
+        <span>API Documentation</span>
+        <FiChevronRight className="quick-link-arrow" />
+    </a>
+</div>
 
             {/* Stats */}
             <div className="stats-grid">
