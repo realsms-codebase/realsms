@@ -14,7 +14,6 @@ import {
     FiShoppingCart,
     FiTool,
     FiGift,
-    FiBookOpen,
 } from "react-icons/fi";
 import { FaWallet } from "react-icons/fa";
 import { FaTelegramPlane, FaWhatsapp } from "react-icons/fa";
