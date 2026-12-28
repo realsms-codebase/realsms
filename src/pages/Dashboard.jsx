@@ -473,7 +473,7 @@ const Dashboard = ({ darkMode }) => {
     </a>
 
     <a href="/settings/support" className="quick-link">
-    <div className="quick-link-icon blue">
+    <div className="quick-link-icon teal">
         <FiHeadphones />
     </div>
     <span>Support</span>
@@ -481,7 +481,7 @@ const Dashboard = ({ darkMode }) => {
 </a>
 
 <a href="/settings/video-tutorials" className="quick-link">
-    <div className="quick-link-icon purple">
+    <div className="quick-link-icon indigo">
         <FiPlayCircle />
     </div>
     <span>Video Tutorials</span>
