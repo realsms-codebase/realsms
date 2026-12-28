@@ -14,6 +14,8 @@ import {
     FiShoppingCart,
     FiTool,
     FiGift,
+    FiPlayCircle,
+    FiHeadphones,
 } from "react-icons/fi";
 import { FaWallet } from "react-icons/fa";
 import { FaTelegramPlane, FaWhatsapp } from "react-icons/fa";
@@ -469,6 +471,22 @@ const Dashboard = ({ darkMode }) => {
         <span>eSIM</span>
         <FiChevronRight />
     </a>
+
+    <a href="/settings/support" className="quick-link">
+    <div className="quick-link-icon blue">
+        <FiHeadphones />
+    </div>
+    <span>Support</span>
+    <FiChevronRight />
+</a>
+
+<a href="/settings/video-tutorials" className="quick-link">
+    <div className="quick-link-icon purple">
+        <FiPlayCircle />
+    </div>
+    <span>Video Tutorials</span>
+    <FiChevronRight />
+</a>
 </div>
             {/* Stats */}
             <div className="stats-grid">
