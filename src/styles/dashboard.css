@@ -423,8 +423,8 @@
 @media (max-width: 768px) {
     .quick-links {
         display: grid;
-        grid-template-columns: repeat(5, minmax(0, 1fr));
-        gap: 12px 5px;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 16px 8px;
         justify-items: center;
         margin-bottom: 20px;
     }
