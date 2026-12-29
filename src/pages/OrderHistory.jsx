@@ -4,6 +4,11 @@ import "../styles/order-history.css";
 import {
     FiChevronLeft,
     FiChevronRight,
+    FiHome,
+    FiPlus,
+    FiSmartphone,
+    FiFileText,
+    FiRepeat,
 } from "react-icons/fi";
 
 
@@ -280,36 +285,6 @@ const MobileSkeleton = () => {
         </div>
     );
 };
-
-    // const handleResend = async (orderid) => {
-    //     try {
-    //         setLoadingId(orderid);
-
-    //         const res = await axios.post(
-    //             `${API_URL}/api/smspool/resend`,
-    //             { orderid },
-    //             {
-    //                 headers: {
-    //                     Authorization: `Bearer ${localStorage.getItem("token")}`,
-    //                 },
-    //             }
-    //         );
-
-    //         if (res.data.success) {
-    //             if (res.data.otp) {
-    //                 alert(`New OTP: ${res.data.otp}`);
-    //             } else {
-    //                 alert(res.data.message);
-    //             }
-
-    //             fetchOrders();
-    //         }
-    //     } catch (err) {
-    //         alert("Failed to resend OTP");
-    //     } finally {
-    //         setLoadingId(null);
-    //     }
-    // };
 
     // ================================
     //  GET SERVICE NAME
@@ -678,6 +653,37 @@ const MobileSkeleton = () => {
                     </>
                 )}
             </div>
+            {/* Mobile Floating Navigation */}
+<nav className="mobile-floating-nav">
+
+    <a href="/dashboard" className="mobile-nav-item">
+        <FiHome />
+        <span>Home</span>
+    </a>
+
+    <a href="/order-history" className="mobile-nav-item active">
+        <FiSmartphone />
+        <span>Number History</span>
+    </a>
+
+    <a href="/fund-wallet" className="mobile-fund-button">
+        <div className="fund-plus-icon">
+            <FiPlus />
+        </div>
+        <span>Fund Wallet</span>
+    </a>
+
+    <a href="/logs-history" className="mobile-nav-item">
+        <FiFileText />
+        <span>Logs History</span>
+    </a>
+
+    <a href="/transaction-history" className="mobile-nav-item">
+        <FiRepeat />
+        <span>Transactions</span>
+    </a>
+
+</nav>
         </div>
     );
 };
