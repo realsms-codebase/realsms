@@ -18,7 +18,6 @@ import {
     FiHeadphones,
     FiHome,
     FiPlus,
-    FiClock,
     FiRepeat,
 } from "react-icons/fi";
 
