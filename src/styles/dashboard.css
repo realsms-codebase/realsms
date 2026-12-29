@@ -96,6 +96,66 @@
   height: 10px;
 }
 
+/* =========================
+   QUICK LINKS SKELETON
+========================= */
+
+.quick-links-skeleton {
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.quick-link-skeleton {
+    width: 85px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+}
+
+.quick-link-skeleton-icon {
+    width: 58px;
+    height: 58px;
+    min-width: 58px;
+    border-radius: 50%;
+}
+
+.quick-link-skeleton-text {
+    width: 58px;
+    height: 9px;
+    border-radius: 999px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .quick-links-skeleton {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 16px 8px;
+        justify-items: center;
+        margin-bottom: 20px;
+    }
+
+    .quick-link-skeleton {
+        width: 100%;
+        gap: 7px;
+    }
+
+    .quick-link-skeleton-icon {
+        width: 48px;
+        height: 48px;
+        min-width: 48px;
+    }
+
+    .quick-link-skeleton-text {
+        width: 42px;
+        height: 8px;
+    }
+}
+
 /* Headings */
 
 .heading {
