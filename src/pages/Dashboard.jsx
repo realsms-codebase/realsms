@@ -16,7 +16,12 @@ import {
     FiGift,
     FiPlayCircle,
     FiHeadphones,
+    FiHome,
+    FiPlus,
+    FiClock,
+    FiRepeat,
 } from "react-icons/fi";
+
 import { FaWallet } from "react-icons/fa";
 import { FaTelegramPlane, FaWhatsapp } from "react-icons/fa";
 import { useBalance } from "../context/BalanceContext";
@@ -628,6 +633,39 @@ const Dashboard = ({ darkMode }) => {
                     </div>
                 </div>
             </div>
+
+            {/* Mobile Floating Navigation */}
+<nav className="mobile-floating-nav">
+
+    <a href="/dashboard" className="mobile-nav-item active">
+        <FiHome />
+        <span>Home</span>
+    </a>
+
+    <a href="/order-history" className="mobile-nav-item">
+        <FiSmartphone />
+        <span>Number History</span>
+    </a>
+
+    {/* Fund Wallet */}
+    <a href="/fund-wallet" className="mobile-fund-button">
+        <div className="fund-plus-icon">
+            <FiPlus />
+        </div>
+        <span>Fund Wallet</span>
+    </a>
+
+    <a href="/logs-history" className="mobile-nav-item">
+        <FiFileText />
+        <span>Logs History</span>
+    </a>
+
+    <a href="/transaction-history" className="mobile-nav-item">
+        <FiRepeat />
+        <span>Transactions</span>
+    </a>
+
+</nav>
 
             {/* ADD TELEGRAM BUTTON HERE */}
             <a
