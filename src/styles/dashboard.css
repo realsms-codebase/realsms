@@ -457,6 +457,152 @@
     }
 }
 
+/* =================================
+   MOBILE FLOATING NAVIGATION
+================================= */
+
+.mobile-floating-nav {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    .mobile-floating-nav {
+        display: flex;
+        position: fixed;
+        bottom: 14px;
+        left: 12px;
+        right: 12px;
+
+        height: 72px;
+        padding: 7px 5px;
+
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+
+        border-radius: 22px;
+
+        align-items: center;
+        justify-content: space-around;
+
+        box-shadow: 0 5px 25px rgba(0, 0, 0, 0.13);
+
+        z-index: 999;
+    }
+
+    .mobile-nav-item {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        gap: 5px;
+
+        text-decoration: none;
+        color: var(--secondary-text);
+
+        font-size: 9px;
+        font-weight: 600;
+
+        min-width: 0;
+        transition: 0.2s ease;
+    }
+
+    .mobile-nav-item svg {
+        font-size: 19px;
+        stroke-width: 2;
+    }
+
+    .mobile-nav-item span {
+        white-space: nowrap;
+    }
+
+    .mobile-nav-item.active {
+        color: var(--primary);
+    }
+
+    /* FUND WALLET BUTTON */
+
+    .mobile-fund-button {
+        flex: 1.15;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        gap: 4px;
+
+        text-decoration: none;
+        color: var(--text-color);
+
+        font-size: 9px;
+        font-weight: 700;
+
+        margin-top: -28px;
+        min-width: 0;
+    }
+
+    .fund-plus-icon {
+        width: 52px;
+        height: 52px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        background: var(--primary);
+        color: #fff;
+
+        border: 5px solid var(--bg-color);
+        border-radius: 50%;
+
+        box-shadow: 0 4px 12px rgba(124, 58, 237, 0.3);
+
+        transition: transform 0.2s ease;
+    }
+
+    .fund-plus-icon svg {
+        font-size: 23px;
+        stroke-width: 2.8;
+    }
+
+    .mobile-fund-button:active .fund-plus-icon {
+        transform: scale(0.92);
+    }
+
+    /* Prevent content from hiding behind navbar */
+
+    .dashboard-page {
+        padding-bottom: 105px;
+    }
+
+    /* Keep Telegram button above bottom navigation */
+
+    .telegram-float {
+        bottom: 100px !important;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .mobile-floating-nav {
+        left: 7px;
+        right: 7px;
+        padding-left: 2px;
+        padding-right: 2px;
+    }
+
+    .mobile-nav-item {
+        font-size: 8px;
+    }
+
+    .mobile-nav-item svg {
+        font-size: 17px;
+    }
+}
+
 
 /* Stats */
 .stats-grid {
