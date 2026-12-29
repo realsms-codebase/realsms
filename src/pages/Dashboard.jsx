@@ -270,6 +270,16 @@ const Dashboard = ({ darkMode }) => {
                 {/* Hero Banner */}
                 <div className="hero-banner skeleton-block"></div>
 
+                {/* Quick Links Skeleton */}
+<div className="quick-links quick-links-skeleton">
+    {[1, 2, 3, 4, 5, 6, 7, 8].map((item) => (
+        <div className="quick-link-skeleton" key={item}>
+            <div className="skeleton-block quick-link-skeleton-icon"></div>
+            <div className="skeleton-line quick-link-skeleton-text"></div>
+        </div>
+    ))}
+</div>
+
                 {/* Stats */}
                 <div className="stats-grid">
                     {[1, 2, 3, 4].map((item) => (
