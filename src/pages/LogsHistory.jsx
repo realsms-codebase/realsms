@@ -1,5 +1,12 @@
 import React, { useEffect, useState, useMemo } from "react";
 import axios from "axios";
+import {
+  FiHome,
+  FiPlus,
+  FiSmartphone,
+  FiFileText,
+  FiRepeat,
+} from "react-icons/fi";
 import "../styles/order-history.css";
 
 const ORDERS_PER_PAGE = 10;
@@ -380,6 +387,39 @@ const LogsMobileSkeleton = () => {
           )}
         </>
       )}
+
+      {/* Mobile Floating Navigation */}
+<nav className="mobile-floating-nav">
+
+  <a href="/dashboard" className="mobile-nav-item">
+    <FiHome />
+    <span>Home</span>
+  </a>
+
+  <a href="/order-history" className="mobile-nav-item">
+    <FiSmartphone />
+    <span>Number History</span>
+  </a>
+
+  {/* Fund Wallet */}
+  <a href="/fund-wallet" className="mobile-fund-button">
+    <div className="fund-plus-icon">
+      <FiPlus />
+    </div>
+    <span>Fund Wallet</span>
+  </a>
+
+  <a href="/logs-history" className="mobile-nav-item active">
+    <FiFileText />
+    <span>Logs History</span>
+  </a>
+
+  <a href="/transaction-history" className="mobile-nav-item">
+    <FiRepeat />
+    <span>Transactions</span>
+  </a>
+
+</nav>
     </div>
   );
 };
