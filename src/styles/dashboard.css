@@ -429,6 +429,11 @@
     color: #4338ca;
 }
 
+.quick-link-icon.gray {
+    background: #f1f5f9;
+    color: #475569;
+}
+
 /* Mobile */
 @media (max-width: 768px) {
     .quick-links {
