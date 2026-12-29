@@ -664,6 +664,14 @@ const Dashboard = ({ darkMode }) => {
         <span>Transactions</span>
     </a>
 
+    <a href="/settings" className="quick-link">
+    <div className="quick-link-icon gray">
+        <FiSettings />
+    </div>
+    <span>Settings</span>
+    <FiChevronRight />
+</a>
+
 </nav>
 
             {/* ADD TELEGRAM BUTTON HERE */}
