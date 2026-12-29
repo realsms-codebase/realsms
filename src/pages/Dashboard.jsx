@@ -19,6 +19,7 @@ import {
     FiHome,
     FiPlus,
     FiRepeat,
+    FiSettings,
 } from "react-icons/fi";
 
 import { FaWallet } from "react-icons/fa";
