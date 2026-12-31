@@ -360,6 +360,7 @@
 
 import React, { useEffect, useState } from "react";
 import accszoneApi from "../services/accszoneApi";
+import "../styles/purchase-logs.css";
 
 const AccsZone = () => {
   const [categories, setCategories] = useState([]);
