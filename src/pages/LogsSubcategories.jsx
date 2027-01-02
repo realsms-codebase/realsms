@@ -1,13 +1,10 @@
 import React, { useEffect, useState } from "react";
-import { useNavigate } from "react-router-dom";
 import { useParams, useNavigate } from "react-router-dom";
 import { FiArrowLeft, FiGrid } from "react-icons/fi";
 import accszoneApi from "../services/accszoneApi";
 import "../styles/purchase-logs.css";
 
 const AccsZoneSubcategories = () => {
-  const navigate = useNavigate();
-  
   const { categoryId } = useParams();
   const navigate = useNavigate();
 
