@@ -1,9 +1,8 @@
-
 import React, { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import { FiArrowLeft, FiGrid } from "react-icons/fi";
 import accszoneApi from "../services/accszoneApi";
-import "../styles/accszone.css";
+import "../styles/purchase-logs.css";
 
 const AccsZoneSubcategories = () => {
   const { categoryId } = useParams();
