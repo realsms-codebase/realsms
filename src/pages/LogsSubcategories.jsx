@@ -1,10 +1,13 @@
 import React, { useEffect, useState } from "react";
+import { useNavigate } from "react-router-dom";
 import { useParams, useNavigate } from "react-router-dom";
 import { FiArrowLeft, FiGrid } from "react-icons/fi";
 import accszoneApi from "../services/accszoneApi";
 import "../styles/purchase-logs.css";
 
 const AccsZoneSubcategories = () => {
+  const navigate = useNavigate();
+  
   const { categoryId } = useParams();
   const navigate = useNavigate();
 
@@ -72,18 +75,27 @@ const AccsZoneSubcategories = () => {
       {!loading && !error && (
         <>
           {subcategories.length > 0 ? (
-            <div className="accszone-category-grid">
-              {subcategories.map((subcategory) => (
-                <div
-                  className="accszone-category-card"
-                  key={subcategory.id}
-                >
-                  <div className="accszone-subcategory-icon">
-                    <FiGrid />
-                  </div>
+            <div
+  className="accszone-category-card"
+  key={subcategory.id}
+  onClick={() =>
+    navigate(`/digital-products/subcategory/${subcategory.id}`)
+  }
+  role="button"
+  tabIndex={0}
+  onKeyDown={(e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      navigate(`/digital-products/subcategory/${subcategory.id}`);
+    }
+  }}
+>
+  <div className="accszone-subcategory-icon">
+    <FiGrid />
+  </div>
 
-                  <h3>{subcategory.title}</h3>
-                </div>
+  <h3>{subcategory.title}</h3>
+</div>
               ))}
             </div>
           ) : (
