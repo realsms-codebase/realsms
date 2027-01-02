@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import "../styles/purchase-logs.css";
 
 const htmlToText = (html = "") => {
   const doc = new DOMParser().parseFromString(html, "text/html");
