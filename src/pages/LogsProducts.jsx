@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import { FiArrowLeft, FiShoppingCart } from "react-icons/fi";
 import accszoneApi from "../services/accszoneApi";
+import ProductDescription from "../components/ProductDescription";
 import "../styles/purchase-logs.css";
 
 const LogsProducts = () => {
@@ -95,12 +96,7 @@ const LogsProducts = () => {
               <div className="accszone-product-info">
                 <h3>{product.title}</h3>
 
-                <p>
-  {product.description
-    ? htmlToText(product.description)
-    : "No description available."}
-</p>
-              </div>
+                <ProductDescription description={product.description} />
 
               <div className="accszone-product-footer">
                 <strong>
