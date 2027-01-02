@@ -144,6 +144,21 @@
   cursor: pointer;
 }
 
+.accszone-read-more {
+  background: none;
+  border: none;
+  padding: 0;
+  margin-top: 5px;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.accszone-read-more:hover {
+  text-decoration: underline;
+}
+
 @media (max-width: 900px) {
   .accszone-product-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
