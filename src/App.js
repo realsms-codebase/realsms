@@ -14,6 +14,7 @@ import { ThemeProvider } from "./context/ThemeContext";
 import Dashboard from "./pages/Dashboard";
 import BuyNumbers from "./pages/BuyNumbers";
 import PurchaseLogs from "./pages/PurchaseLogs";
+import LogsSubcategories from "./pages/LogsSubcategories";
 import ActiveOrder from "./pages/ActiveOrder";
 import OrderHistory from "./pages/OrderHistory";
 import LogsHistory from "./pages/LogsHistory";
@@ -89,6 +90,10 @@ function App() {
                                         <Route
                                             path="/purchase-logs"
                                             element={<PurchaseLogs />}
+                                        />
+                                        <Route
+                                            path="/digital-products/category/:categoryId"
+                                            element={<AccsZoneSubcategories />}
                                         />
 
                                         <Route
