@@ -48,26 +48,37 @@ const AccsZone = () => {
 
       {error && <p className="accszone-error">{error}</p>}
 
-      {!loading && !error && (
-        <div className="accszone-category-grid">
-          {categories.map((category) => (
-            <div
-  className="accszone-category-card"
-  key={category.id}
-  onClick={() =>
-    navigate(`/digital-products/category/${category.id}`)
-  }
-  role="button"
-  tabIndex={0}
-  onKeyDown={(e) => {
-    if (e.key === "Enter" || e.key === " ") {
-      navigate(`/digital-products/category/${category.id}`);
-    }
-  }}
->
-          ))}
-        </div>
-      )}
+     {!loading && !error && (
+  <div className="accszone-category-grid">
+    {categories.map((category) => (
+      <div
+        className="accszone-category-card"
+        key={category.id}
+        onClick={() =>
+          navigate(`/digital-products/category/${category.id}`)
+        }
+        role="button"
+        tabIndex={0}
+        onKeyDown={(e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            navigate(`/digital-products/category/${category.id}`);
+          }
+        }}
+      >
+        {category.image && (
+          <img
+            src={category.image}
+            alt={category.title}
+            className="accszone-category-image"
+          />
+        )}
+
+        <h3>{category.title}</h3>
+      </div>
+    ))}
+  </div>
+)}
 
       {!loading && !error && categories.length === 0 && (
         <p>No categories available.</p>
