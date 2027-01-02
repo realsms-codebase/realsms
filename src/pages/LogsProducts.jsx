@@ -52,7 +52,11 @@ const LogsProducts = () => {
     "text/html"
   );
 
-  return document.body.textContent || "";
+  const text = document.body.textContent || "";
+
+  return text.trim().length > 500
+    ? text.trim().slice(0, 500) + "..."
+    : text.trim();
 };
 
   return (
