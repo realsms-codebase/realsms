@@ -93,7 +93,7 @@ function App() {
                                         />
                                         <Route
                                             path="/digital-products/category/:categoryId"
-                                            element={<AccsZoneSubcategories />}
+                                            element={<LogsSubcategories />}
                                         />
 
                                         <Route
