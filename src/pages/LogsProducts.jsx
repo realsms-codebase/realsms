@@ -81,12 +81,11 @@ const LogsProducts = () => {
               key={product.id}
             >
               <div className="accszone-product-info">
-                <h3>{product.title}</h3>
-
-                <div className="accszone-product-info">
   <h3>{product.title}</h3>
   <ProductDescription description={product.description} />
 </div>
+
+                
 
               <div className="accszone-product-footer">
                 <strong>
