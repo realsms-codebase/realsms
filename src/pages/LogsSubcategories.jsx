@@ -49,7 +49,7 @@ const AccsZoneSubcategories = () => {
 
       <button
         className="accszone-back-btn"
-        onClick={() => navigate("/digital-products")}
+        onClick={() => navigate("/purchase-logs")}
       >
         <FiArrowLeft />
         Back to Categories
