@@ -15,6 +15,7 @@ import Dashboard from "./pages/Dashboard";
 import BuyNumbers from "./pages/BuyNumbers";
 import PurchaseLogs from "./pages/PurchaseLogs";
 import LogsSubcategories from "./pages/LogsSubcategories";
+import LogsProducts from "./pages/LogsProducts";
 import ActiveOrder from "./pages/ActiveOrder";
 import OrderHistory from "./pages/OrderHistory";
 import LogsHistory from "./pages/LogsHistory";
@@ -94,6 +95,10 @@ function App() {
                                         <Route
                                             path="/digital-products/category/:categoryId"
                                             element={<LogsSubcategories />}
+                                        />
+                                        <Route
+                                            path="/digital-products/subcategory/:subcategoryId"
+                                            element={<LogsProducts />}
                                         />
 
                                         <Route
