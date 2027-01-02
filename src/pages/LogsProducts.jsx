@@ -47,19 +47,6 @@ const LogsProducts = () => {
     fetchProducts();
   }, [subcategoryId]);
 
-  const htmlToText = (html = "") => {
-  const document = new DOMParser().parseFromString(
-    html,
-    "text/html"
-  );
-
-  const text = document.body.textContent || "";
-
-  return text.trim().length > 500
-    ? text.trim().slice(0, 500) + "..."
-    : text.trim();
-};
-
   return (
     <div className="accszone-page">
 
@@ -96,7 +83,10 @@ const LogsProducts = () => {
               <div className="accszone-product-info">
                 <h3>{product.title}</h3>
 
-                <ProductDescription description={product.description} />
+                <div className="accszone-product-info">
+  <h3>{product.title}</h3>
+  <ProductDescription description={product.description} />
+</div>
 
               <div className="accszone-product-footer">
                 <strong>
