@@ -46,6 +46,15 @@ const LogsProducts = () => {
     fetchProducts();
   }, [subcategoryId]);
 
+  const htmlToText = (html = "") => {
+  const document = new DOMParser().parseFromString(
+    html,
+    "text/html"
+  );
+
+  return document.body.textContent || "";
+};
+
   return (
     <div className="accszone-page">
 
@@ -83,9 +92,10 @@ const LogsProducts = () => {
                 <h3>{product.title}</h3>
 
                 <p>
-                  {product.description ||
-                    "View product details for more information."}
-                </p>
+  {product.description
+    ? htmlToText(product.description)
+    : "No description available."}
+</p>
               </div>
 
               <div className="accszone-product-footer">
